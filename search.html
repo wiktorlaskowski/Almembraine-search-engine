@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Almembraine</title>
+     <link rel="stylesheet" href="main.css">
+     <script defer src="search.js"></script>
+</head>
+<body>
+     <header class="thridbar">
+          <a href="index.html"><h3><img src="logo.svg"></h3></a>
+          <input id="searchquery" type="text" required onkeydown="if (event.key === 'Enter' && this.value.trim()) location.href = 'search.html?q=' + encodeURIComponent(this.value.trim());">
+          <nav>
+               <a href="uhh.html">Amail</a>
+          </nav>
+     </header>
+     <main>
+          <div id="tabs"></div>
+          <div id="results-info"></div>
+          <ol id="results"></ol>
+     </main>
+     <footer>
+          <p>2026 Almembraine. | Beta search engine, do not distribute.</p>
+     </footer>
+</body>
+</html>
